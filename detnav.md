@@ -56,7 +56,7 @@ Requeriminetos
 
 Descargamos detnav-1.0.tar.gz dentro de /opt/
 
-[https://repo.servisofts.com/client/tycsis/detnav/1.0/detnav-1.0.tar.gz](Descargamos de Servisofts/detnav)
+[https://repo.servisofts.com/client/tycsis/detnav/1.0/detnav-1.0.tar.gz](Descargamos de Servisofts)
 
 ```bash
 
