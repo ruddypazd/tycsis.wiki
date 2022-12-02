@@ -40,13 +40,13 @@ La estructura de los nuevos campos se describe en el anexo 2. Se tiene que mante
 
 # RNF-001: Tecnologías
 El lenguaje que se tiene son los que tiene la solución actualmente: 
-- Java
-- Spark
-- Scala
-- Python 
-- Oracle 
-- Cassandra 
-- Sistema operativo linux red hat Enterprise 6.9
+- [Java](https://en.wikipedia.org/wiki/Java_(programming_language))
+- [Spark](https://spark.apache.org/)
+- [Scala](https://www.scala-lang.org/)
+- [Python](https://www.python.org/)
+- [Oracle](https://www.oracle.com/database/)
+- [Cassandra](https://cassandra.apache.org/_/index.html)
+- [Sistema operativo linux red hat Enterprise 6.9](https://www.redhat.com/en)
 
 # Instalacion de entorno detnav spark
 
@@ -56,7 +56,7 @@ Requeriminetos
 
 Descargamos detnav-1.0.tar.gz dentro de /opt/
 
-[https://repo.servisofts.com/client/tycsis/detnav/1.0/detnav-1.0.tar.gz](Descargamos de Servisofts)
+- [Descargamos de Servisofts](https://repo.servisofts.com/client/tycsis/detnav/1.0/detnav-1.0.tar.gz)
 
 ```bash
 
