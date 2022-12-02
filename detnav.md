@@ -1,8 +1,17 @@
-Detalle navegacion Spark Cassandra
+Detalle navegacion 
 
 
 
 
+
+
+
+
+![image](https://user-images.githubusercontent.com/7370358/205217339-1dee9efc-6766-4cae-9490-73cd5e87711d.png)
+
+
+
+![image](https://user-images.githubusercontent.com/7370358/205217370-0b93e174-fed8-430f-b1b9-c1c38fb4850c.png)
 
 Requeriminetos
 - Java 8
