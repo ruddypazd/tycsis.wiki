@@ -1,5 +1,16 @@
 Detalle navegacion 
 
+# Resumen Gerencial
+
+Se requiere realizar el Upgrade de versión de Softtware de PCRF, con la finalidad de cumplir con los controles SOX y tener implementada la última versión vigente.
+
+
+
+
+Con este upgrade de la versión del PCRF, se van a generar nuevos formatos de archivos Logs que contienen información de la navegación de los clientes, por lo que se requiere actualizar el siguiente proceso:
+    • Proceso Oracle que procesa información de detalle de megas de los clientes, esta información se muestra en la aplicación web vista 360.
+
+# Restricciones y metas de arquitectura
 
 
 
