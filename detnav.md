@@ -19,22 +19,39 @@ Con este upgrade de la versión del PCRF, se van a generar nuevos formatos de ar
 
 # Requisitos Funcionales
 
+Se tiene que realizar un cambio en proceso Oracle, el cambio consiste modificar el proceso actual (proceso que realiza la lectura de Logs del PRS y carga los datos en una base de datos Oracle) y que puede leer los nuevos campos que se van a generar en el nuevo formato del archivo LOG. Se tiene que realizar el desarrollo y modificación en los siguientes procesos: 
+1. Importador (lenguaje de programación java) 
+2. Acumulador (lenguaje de programación Python)
 
+![image](https://user-images.githubusercontent.com/7370358/205217868-f48531c7-e8db-496f-b874-fff177d3eb85.png)
 
+La estructura de los nuevos campos se describe en el anexo 2. Se tiene que mantener el tiempo de procesamiento de este flujo. No modificar la estructura de la base de datos. La estructura se muestra en el anexo 1. No modificar la arquitectura de la solución.
 
+# Anexo 1
+## Diagrama de Base de Datos Oracle
+![image](https://user-images.githubusercontent.com/7370358/205218308-958d0e32-ed8a-441f-b0d5-1c3c03fb99c3.png)
 
+# Anexo 2
+## Diferencias de campos
+![image](https://user-images.githubusercontent.com/7370358/205218370-7fb4c25a-a75c-4cfa-92d3-bdd266f8a729.png)
 
+## Nuevos campos
+![image](https://user-images.githubusercontent.com/7370358/205218399-4b337402-70ed-4d70-8a84-7c8d8b123267.png)
 
+# RNF-001: Tecnologías
+El lenguaje que se tiene son los que tiene la solución actualmente: 
+- Java
+- Spark
+- Scala
+- Python 
+- Oracle 
+- Cassandra 
+- Sistema operativo linux red hat Enterprise 6.9
 
-![image](https://user-images.githubusercontent.com/7370358/205217339-1dee9efc-6766-4cae-9490-73cd5e87711d.png)
-
-
-
-![image](https://user-images.githubusercontent.com/7370358/205217370-0b93e174-fed8-430f-b1b9-c1c38fb4850c.png)
+# Instalacion de entorno detnav spark
 
 Requeriminetos
 - Java 8
-
 
 
 Descargamos detnav-1.0.tar.gz dentro de /opt/
